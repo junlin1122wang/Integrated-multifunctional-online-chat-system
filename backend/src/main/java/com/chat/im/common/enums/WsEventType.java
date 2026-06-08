@@ -1,0 +1,16 @@
+package com.chat.im.common.enums;
+
+public enum WsEventType {
+    MESSAGE_CREATED,
+    MESSAGE_DELIVERED,
+    MESSAGE_READ,
+    MESSAGE_RECALLED,
+    MENTIONED,
+    TYPING,
+    CALL_INVITE,
+    CALL_RESPONSE,
+    CALL_SIGNAL,
+    CALL_ENDED,
+    CONVERSATION_UPDATED,
+    PRESENCE_CHANGED
+}

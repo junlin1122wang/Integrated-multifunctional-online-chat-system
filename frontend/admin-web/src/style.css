@@ -1,0 +1,102 @@
+:root {
+  font-family: "Space Grotesk", "Microsoft YaHei", sans-serif;
+  color: #1e2f35;
+  background:
+    radial-gradient(circle at top right, rgba(243, 172, 97, 0.32), transparent 25%),
+    linear-gradient(135deg, #f4f0e8, #edf5f5 58%, #e7eef8);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+#app {
+  min-height: 100vh;
+}
+
+.admin-shell,
+.dashboard-shell {
+  min-height: 100vh;
+  padding: 24px;
+}
+
+.admin-shell {
+  display: grid;
+  place-items: center;
+}
+
+.admin-card,
+.dashboard-header,
+.stats-grid article,
+.el-tabs {
+  background: rgba(255, 255, 255, 0.84);
+  border: 1px solid rgba(30, 47, 53, 0.1);
+  border-radius: 26px;
+  box-shadow: 0 24px 70px rgba(30, 47, 53, 0.08);
+  backdrop-filter: blur(14px);
+}
+
+.admin-card {
+  width: min(460px, 100%);
+  padding: 36px;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: #146d77;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.copy {
+  color: #566f76;
+}
+
+.submit {
+  width: 100%;
+}
+
+.dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: center;
+  padding: 20px 24px;
+  margin-bottom: 18px;
+}
+
+.header-actions,
+.stats-grid {
+  display: flex;
+  gap: 14px;
+}
+
+.stats-grid {
+  margin-bottom: 18px;
+  flex-wrap: wrap;
+}
+
+.stats-grid article {
+  min-width: 180px;
+  padding: 18px 20px;
+  display: grid;
+  gap: 6px;
+}
+
+.stats-grid strong {
+  font-size: 32px;
+}
+
+@media (max-width: 900px) {
+  .dashboard-header,
+  .header-actions {
+    display: grid;
+  }
+}
